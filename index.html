@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Anime Nerds — discover anime-inspired figures, hoodies and collectibles.">
+  <title>The Anime Nerds | Anime Void</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <!-- Brand panel: the cloud-like edge is made with CSS. -->
+    <aside class="brand-panel">
+      <div class="branch branch-top" aria-hidden="true">✿　✧　❀</div>
+      <div class="brand-mark" aria-hidden="true">
+        <span class="enso"></span>
+        <span class="torii">⛩</span>
+      </div>
+      <a class="brand-name" href="#home">The<br>Anime<br>Nerds<span class="brand-star">✦</span></a>
+      <div class="brand-caption"><span></span> EST. ANIME CULTURE <span></span></div>
+      <div class="cloud-decoration" aria-hidden="true">〰　☁　〰</div>
+      <div class="petals" aria-hidden="true">✿　·　✧　·　❀</div>
+    </aside>
+
+    <div class="hero-content">
+      <div class="sky-stars" aria-hidden="true">✦　·　✧　　　✦　　·　✧</div>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="hero-kicker">✦　アニメ · ANIME CULTURE　✦</div>
+      <h1>ANIME <span>VOID</span></h1>
+      <p class="tagline">Beyond the ordinary.</p>
+      <div class="hero-rule"><span></span> DISCOVER · COLLECT · REPEAT <span></span></div>
+      <a class="explore-link" href="#collection">EXPLORE COLLECTION <span>↓</span></a>
+      <div class="pagoda" aria-hidden="true">⌂</div>
+      <div class="mist mist-one" aria-hidden="true"></div>
+      <div class="mist mist-two" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <span></span><span class="heading-star">✦</span>
+        <h2>MERCHANDISE COLLECTION</h2>
+        <span class="heading-star">✦</span><span></span>
+      </div>
+      <p class="section-intro">Find something that feels like it came straight from your favourite universe.</p>
+
+      <div class="category-row" aria-label="Filter products">
+        <button class="filter-button active" data-filter="all">All items</button>
+        <button class="filter-button" data-filter="figures">Figures</button>
+        <button class="filter-button" data-filter="apparel">Apparel</button>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="figures">
+          <div class="product-art figure-art art-one"><span class="art-symbol">王</span><span class="art-label">COLLECTOR'S FIGURE</span><span class="figure-silhouette">✦</span></div>
+          <div class="product-info"><div><p class="product-type">FIGURES</p><h3>Adventure Figure</h3></div><p class="price">₹1,499</p></div>
+          <button class="add-button" data-product="Adventure Figure">Add to bag <span>＋</span></button>
+        </article>
+
+        <article class="product-card" data-category="figures">
+          <div class="product-art figure-art art-two"><span class="art-symbol">術</span><span class="art-label">LIMITED DISPLAY</span><span class="figure-silhouette">✧</span></div>
+          <div class="product-info"><div><p class="product-type">FIGURES</p><h3>Midnight Sorcerer</h3></div><p class="price">₹1,799</p></div>
+          <button class="add-button" data-product="Midnight Sorcerer">Add to bag <span>＋</span></button>
+        </article>
+
+        <article class="product-card" data-category="apparel">
+          <div class="product-art hoodie-art art-three"><span class="hoodie-shape">悟</span><span class="art-label">EVERYDAY COMFORT</span></div>
+          <div class="product-info"><div><p class="product-type">APPAREL</p><h3>Kanji Oversized Hoodie</h3></div><p class="price">₹1,299</p></div>
+          <button class="add-button" data-product="Kanji Oversized Hoodie">Add to bag <span>＋</span></button>
+        </article>
+
+        <article class="product-card" data-category="apparel">
+          <div class="product-art hoodie-art art-four"><span class="hoodie-shape">雲</span><span class="art-label">FAN FAVOURITE</span></div>
+          <div class="product-info"><div><p class="product-type">APPAREL</p><h3>Crimson Cloud Hoodie</h3></div><p class="price">₹1,499</p></div>
+          <button class="add-button" data-product="Crimson Cloud Hoodie">Add to bag <span>＋</span></button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home">THE ANIME NERDS</a>
+    <p>Discover · Collect · Repeat</p>
+    <p class="copyright">© <span id="year"></span> The Anime Nerds</p>
+  </footer>
+
+  
+<div class="cart-status" id="cart-toggle" role="button" tabindex="0" aria-expanded="false">
+    <span>YOUR BAG</span>
+    <strong id="cart-count">0</strong>
+</div>
+
+<!-- Shopping cart panel -->
+<section class="cart-panel" id="cart-panel" hidden>
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cart-items">
+        <p>Your bag is currently empty.</p>
+    </div>
+
+    <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cart-total">₹0</strong>
+    </div>
+    
+    <button id="checkout-button" type="button">
+    Proceed to Checkout →
+</button>
+
+    <button id="close-cart" type="button">Continue Shopping</button>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
