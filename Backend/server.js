@@ -21,8 +21,13 @@ const PORT = 3001;
 
 // Middleware
 app.use(cors({
-    origin: "http://127.0.0.1:5500"
+    origin: [
+        "http://127.0.0.1:5500",
+        "https://the-anime-nerds.pages.dev",
+        "https://5161b632.the-anime-nerds.pages.dev"
+    ]
 }));
+
 app.use(express.json({
     limit: "10kb"
 }));
