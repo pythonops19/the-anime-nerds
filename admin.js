@@ -1,6 +1,6 @@
 
 // Backend API address
-const API_URL = "http://localhost:3001";
+const API_URL = "https://the-anime-nerds.onrender.com";
 const adminToken = sessionStorage.getItem("adminToken");
 
 if (!adminToken) {

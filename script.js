@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:3001/api/products";
+const API_URL = "https://the-anime-nerds.onrender.com/api/products";
 
 const productGrid = document.getElementById("product-grid");
 const cartCountDisplay = document.getElementById("cart-count");
